@@ -9,5 +9,33 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-232743-790D-NikiforovQ211ThirdAdjacencyEigenvalue",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $c_3=\\sup\\{\\lambda_3(G)/n : n\\ge 3,\\ G\\text{ is a simple graph on }n\\text{ vertices}\\}$. Is it true that $c_3=1/3$?",
+          "title": "Nikiforov’s Question 2.11 on the asymptotic third adjacency eigenvalue",
+          "value": "The equality determines the sharp coefficient of graph order for bounding the third-largest adjacency eigenvalue over all simple graphs. By Theorem 2.5, it also determines the limit of the largest possible third eigenvalue divided by the order."
+        },
+        "zh": {
+          "statement": "令 $c_3=\\sup\\{\\lambda_3(G)/n : n\\ge 3,\\ G\\text{ 是有 }n\\text{ 个顶点的简单图}\\}$。是否有 $c_3=1/3$？",
+          "title": "Nikiforov 关于第三大邻接特征值渐近常数的问题 2.11",
+          "value": "该等式确定了全体简单图的第三大邻接特征值相对于阶数的最佳上界系数。由定理 2.5，它也给出每个阶数上的第三大邻接特征值最大值除以阶数后所得的极限。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Vladimir Nikiforov"
+        ],
+        "locator": "Question 2.11, §2.2, p. 6, “Is it true that c₃ = 1/3?” Section 2, pp. 3–4, defines λ₃(G) and c₃. Theorem 2.5 identifies c₃ with the limit of the normalized order-wise maxima.",
+        "path": "README.md",
+        "prior_credit": "Vladimir Nikiforov posed the equality in 2015 in the context of Yuan Hong’s general question about adjacency eigenvalue bounds. Varun Sivashankar, Quanyu Tang, and Tanay Wakhare proved λ₃(G) ≤ n/3 − 1 for every n-vertex graph with n ≥ 3 in Theorem 2.1 of arXiv:2608.02429v1. The disjoint union of three cliques of size m has λ₃(G) = m − 1. Dividing by 3m and letting m tend to infinity gives the matching lower bound c₃ ≥ 1/3. Together these bounds give c₃ = 1/3.",
+        "revision": "2c3ff6aead6bfebd7bbe62dbee07d60182d770c0",
+        "sha256": "9630f326d823c2ed6930608260ea95c35db993354db8432221ce38e42577fa99"
+      },
+      "state": "preparing",
+      "target_digest": "1385bd25c1a9e804716e1e983c5fad1b6ba11ec7c19b612cc053f487f869b276"
+    }
+  }
 }
